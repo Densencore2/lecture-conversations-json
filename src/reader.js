@@ -40,7 +40,10 @@ export class Reader {
     const brand = element(header, "div", "cjr-brand");
     element(brand, "div", "cjr-brand-name", "Conversations JSON");
     this.filename = element(brand, "span", "cjr-filename");
-    control(header, "Ouvrir une conversation", "cjr-open", this.choose);
+    const open = control(header, undefined, "cjr-open cjr-open-top", this.choose);
+    open.setAttribute("aria-label", "Ouvrir une conversation");
+    element(open, "span", "cjr-open-full", "Ouvrir une conversation");
+    element(open, "span", "cjr-open-short", "Ouvrir");
     this.bar = element(this.root, "div", "cjr-bar");
     this.search = element(this.bar, "input", "cjr-search");
     this.search.type = "search";
