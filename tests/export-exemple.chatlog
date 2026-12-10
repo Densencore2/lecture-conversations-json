@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "title": "Préparer un carnet de recherche",
+    "dates": {
+      "created": "09/12/2026 14:30"
+    },
+    "powered_by": "Exemple synthétique du format ChatGPT Exporter"
+  },
+  "messages": [
+    {
+      "role": "Prompt",
+      "say": "Je veux un carnet de recherche simple pour suivre mes lectures. Quelle structure garder dans Obsidian ?",
+      "time": "09/12/2026 14:30"
+    },
+    {
+      "role": "Response",
+      "model": "GPT-5",
+      "say": "Je te propose trois sections par lecture. Elles permettent de revenir rapidement à l’idée principale et aux éléments sur lesquels elle repose.\n\n| Section | Contenu |\n| --- | --- |\n| Idée | Le point que tu veux retenir |\n| Preuves | Les citations ou références à retrouver |\n| Suite | Une question à examiner à la prochaine lecture |\n\nAjoute la date et le lien vers la source en tête de la note.",
+      "time": "09/12/2026 14:31"
+    },
+    {
+      "role": "Prompt",
+      "say": "Peux-tu me montrer un exemple de score de lecture et les champs à garder ?",
+      "time": "09/12/2026 14:32"
+    },
+    {
+      "role": "Response",
+      "model": "GPT-5",
+      "say": "Le score combine la pertinence et la confiance. Par exemple, $s = 0{,}7p + 0{,}3c$.\n\n```yaml\nsource: \"Carnet d’exemple\"\npertinence: 0.9\nconfiance: 0.8\n```",
+      "time": "09/12/2026 14:33"
+    }
+  ]
+}
