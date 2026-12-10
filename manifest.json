@@ -1,0 +1,9 @@
+{
+  "id": "lecture-conversations-json",
+  "name": "Lecteur de conversations JSON",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.0",
+  "description": "Ouvre directement les conversations .chatlog et les exports JSON de ChatGPT Exporter dans un lecteur avec recherche et sommaire.",
+  "author": "Contributeurs du Lecteur de conversations JSON",
+  "isDesktopOnly": false
+}
